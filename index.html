@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Printing and Concrete Technology - TEK CLUSTER '25</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Navigation Controls -->
+        <div class="nav-controls">
+            <button class="nav-btn prev-btn" id="prevBtn">❮ Previous</button>
+            <div class="slide-counter">
+                <span id="currentSlide">1</span> / <span id="totalSlides">16</span>
+            </div>
+            <button class="nav-btn next-btn" id="nextBtn">Next ❯</button>
+        </div>
+
+        <!-- Slide 1: Title Slide with KUKA robotic arm -->
+        <div class="slide active" data-slide="1">
+            <div class="title-slide">
+                <div class="title-content">
+                    <div class="event-tag">TEK CLUSTER '25</div>
+                    <h1 class="main-title">3D Printing and Concrete Technology</h1>
+                    <h2 class="subtitle">Revolutionizing Civil Engineering</h2>
+                    <div class="tagline">The Future of Construction is Here</div>
+                    <div class="date">September 13, 2025</div>
+                </div>
+                <div class="title-image">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1756403709/pplx_project_search_images/93bdf88018ce50b22559c48056f108172eb794c0.png" alt="Construction workers inspecting 3D printed concrete structure" class="hero-image">
+                </div>
+                <div class="title-decoration">
+                    <div class="geometric-shape shape1"></div>
+                    <div class="geometric-shape shape2"></div>
+                    <div class="geometric-shape shape3"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Construction Crisis with worker safety images -->
+        <div class="slide" data-slide="2">
+            <div class="slide-header">
+                <h2>🏗️ The Construction Crisis</h2>
+            </div>
+            <div class="slide-layout">
+                <div class="crisis-grid">
+                    <div class="crisis-card">
+                        <div class="crisis-icon">🏠</div>
+                        <h3>Housing Crisis</h3>
+                        <p>1.6-2 billion people lack adequate housing</p>
+                    </div>
+                    <div class="crisis-card">
+                        <div class="crisis-icon">🌍</div>
+                        <h3>Climate Impact</h3>
+                        <p>Construction accounts for 8-10% of global CO₂ emissions</p>
+                    </div>
+                    <div class="crisis-card">
+                        <div class="crisis-icon">👷</div>
+                        <h3>Labor Shortage</h3>
+                        <p>2.4 million workers needed by 2025 in US alone</p>
+                    </div>
+                    <div class="crisis-card">
+                        <div class="crisis-icon">♻️</div>
+                        <h3>Waste Problem</h3>
+                        <p>Traditional methods generate 30-40% material waste</p>
+                    </div>
+                    <div class="crisis-card">
+                        <div class="crisis-icon">📈</div>
+                        <h3>Cost Escalation</h3>
+                        <p>Construction costs rising 3-5% annually</p>
+                    </div>
+                </div>
+                <div class="slide-images">
+                    <div class="image-gallery">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403709/pplx_project_search_images/426a0dfda59d38df3a4dd41e84f4ab47d8b857af.png" alt="Construction workers with laptops and safety gear" class="gallery-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1755293842/pplx_project_search_images/ba23d02013570ef7950723b74a00d008ac3ebc9c.png" alt="3D construction workers with safety helmets" class="gallery-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: 3D Concrete Printing Technology -->
+        <div class="slide" data-slide="3">
+            <div class="slide-header">
+                <h2>🖨️ 3D Concrete Printing Technology</h2>
+            </div>
+            <div class="slide-layout">
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <div class="tech-icon">🏗️</div>
+                        <h3>Additive Manufacturing</h3>
+                        <p>Layer-by-layer construction process</p>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">💻</div>
+                        <h3>Digital Control</h3>
+                        <p>Computer-controlled nozzle extrusion</p>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">🎯</div>
+                        <h3>Precision Building</h3>
+                        <p>Sub-millimeter accuracy achieved</p>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">🧪</div>
+                        <h3>Material Innovation</h3>
+                        <p>Specialized printable concrete mixtures</p>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">🤖</div>
+                        <h3>Automated Process</h3>
+                        <p>Minimal human intervention required</p>
+                    </div>
+                </div>
+                <div class="slide-images">
+                    <div class="featured-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403709/pplx_project_search_images/a0701edffe50fd245a103c801317937fdb11c2dd.png" alt="Close-up of 3D printer nozzle extruding concrete" class="tech-hero">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Market Growth -->
+        <div class="slide" data-slide="4">
+            <div class="slide-header">
+                <h2>📊 Market Growth & Projections</h2>
+            </div>
+            <div class="slide-layout">
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="481.9">$0M</div>
+                        <div class="stat-label">Global Market Size (2024)</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="4.88">$0B</div>
+                        <div class="stat-label">Projected Market (2030)</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="42.9">0%</div>
+                        <div class="stat-label">Annual Growth Rate (CAGR)</div>
+                    </div>
+                </div>
+                <div class="slide-images">
+                    <div class="image-gallery grid-2">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403709/pplx_project_search_images/57e67df2680d24322246f527dc1a9194fb39ab21.png" alt="Large-scale 3D printed building structure" class="gallery-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403709/pplx_project_search_images/d6e4dfc24d0265983f1e34cd68c9b01f0b2ef8ec.png" alt="3D printed building components" class="gallery-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: 3D Printing Process -->
+        <div class="slide" data-slide="5">
+            <div class="slide-header">
+                <h2>⚙️ 3D Printing Process Workflow</h2>
+            </div>
+            <div class="slide-layout">
+                <div class="process-timeline">
+                    <div class="process-step">
+                        <div class="step-icon">🎨</div>
+                        <h3>Digital Design</h3>
+                        <p>CAD/BIM modeling with parametric optimization</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-icon">🧪</div>
+                        <h3>Material Prep</h3>
+                        <p>Printable concrete mixing with precise control</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-icon">🤖</div>
+                        <h3>Automated Printing</h3>
+                        <p>Layer-by-layer deposition with robotic precision</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-icon">✅</div>
+                        <h3>Post-Processing</h3>
+                        <p>Curing, finishing, and quality verification</p>
+                    </div>
+                </div>
+                <div class="slide-images">
+                    <div class="image-gallery">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403710/pplx_project_search_images/5fa2e804382f3c04fc5e94fcd6b4b0fea180d6d7.png" alt="3D printed architectural model with worker" class="gallery-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1755156818/pplx_project_search_images/f944bc4bdffe279a6b7060ad5ce6d8aa3717a738.png" alt="Large-scale 3D printer constructing house" class="gallery-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Advanced Materials -->
+        <div class="slide" data-slide="6">
+            <div class="slide-header">
+                <h2>🧱 Advanced Materials</h2>
+            </div>
+            <div class="slide-layout">
+                <div class="materials-layout">
+                    <div class="materials-column">
+                        <h3>🏗️ Concrete Mixtures</h3>
+                        <div class="material-item">
+                            <span class="material-icon">⚡</span>
+                            <span>High-Strength Portland Cement</span>
+                        </div>
+                        <div class="material-item">
+                            <span class="material-icon">🌿</span>
+                            <span>Fiber-Reinforced Composites</span>
+                        </div>
+                        <div class="material-item">
+                            <span class="material-icon">💧</span>
+                            <span>Self-Consolidating Concrete</span>
+                        </div>
+                        <div class="material-item">
+                            <span class="material-icon">🔬</span>
+                            <span>Nano-Enhanced Additives</span>
+                        </div>
+                    </div>
+                    <div class="materials-column">
+                        <h3>🔬 Special Properties</h3>
+                        <div class="material-item">
+                            <span class="material-icon">⏱️</span>
+                            <span>Rapid Setting Time (15-30 min)</span>
+                        </div>
+                        <div class="material-item">
+                            <span class="material-icon">💪</span>
+                            <span>Enhanced Compressive Strength</span>
+                        </div>
+                        <div class="material-item">
+                            <span class="material-icon">🌡️</span>
+                            <span>Temperature Resistance</span>
+                        </div>
+                        <div class="material-item">
+                            <span class="material-icon">🛡️</span>
+                            <span>Improved Durability</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-images">
+                    <div class="featured-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403709/pplx_project_search_images/d6e4dfc24d0265983f1e34cd68c9b01f0b2ef8ec.png" alt="3D printed building components showcasing materials" class="materials-hero">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Global Success Stories -->
+        <div class="slide" data-slide="7">
+            <div class="slide-header">
+                <h2>🌍 Global Success Stories</h2>
+            </div>
+            <div class="slide-layout">
+                <div class="success-stories">
+                    <div class="story-card">
+                        <h3>🇳🇱 Netherlands</h3>
+                        <p><strong>First 3D Printed Bridge</strong></p>
+                        <p>12-meter concrete bicycle bridge in Gemert</p>
+                    </div>
+                    <div class="story-card">
+                        <h3>🇺🇸 United States</h3>
+                        <p><strong>ICON's Housing Project</strong></p>
+                        <p>World's first 3D printed neighborhood in Austin, Texas</p>
+                    </div>
+                    <div class="story-card">
+                        <h3>🇩🇪 Germany</h3>
+                        <p><strong>BOD Building</strong></p>
+                        <p>Europe's first 3D printed apartment building</p>
+                    </div>
+                </div>
+                <div class="slide-images">
+                    <div class="image-gallery grid-3">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403709/pplx_project_search_images/57e67df2680d24322246f527dc1a9194fb39ab21.png" alt="Large-scale 3D printed building" class="gallery-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403709/pplx_project_search_images/93bdf88018ce50b22559c48056f108172eb794c0.png" alt="Construction workers at 3D printing site" class="gallery-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1755156818/pplx_project_search_images/f944bc4bdffe279a6b7060ad5ce6d8aa3717a738.png" alt="3D printer constructing residential house" class="gallery-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Transformative Benefits -->
+        <div class="slide" data-slide="8">
+            <div class="slide-header">
+                <h2>✨ Transformative Benefits</h2>
+            </div>
+            <div class="slide-layout">
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">⚡</div>
+                        <h3>Speed</h3>
+                        <p>50-70% faster construction</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">💰</div>
+                        <h3>Cost Reduction</h3>
+                        <p>30-60% lower costs</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">♻️</div>
+                        <h3>Zero Waste</h3>
+                        <p>Near-zero material waste</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🎨</div>
+                        <h3>Design Freedom</h3>
+                        <p>Complex geometries possible</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">👥</div>
+                        <h3>Safety</h3>
+                        <p>Reduced on-site labor risks</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🌱</div>
+                        <h3>Sustainability</h3>
+                        <p>Lower carbon footprint</p>
+                    </div>
+                </div>
+                <div class="slide-images">
+                    <div class="featured-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1755156818/pplx_project_search_images/f944bc4bdffe279a6b7060ad5ce6d8aa3717a738.png" alt="Large-scale 3D printer showing construction benefits" class="benefits-hero">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Traditional vs 3D Printing -->
+        <div class="slide" data-slide="9">
+            <div class="slide-header">
+                <h2>⚖️ Traditional vs 3D Printing</h2>
+            </div>
+            <div class="slide-layout">
+                <div class="comparison-table">
+                    <div class="comparison-header">
+                        <div class="comparison-col">Aspect</div>
+                        <div class="comparison-col traditional">Traditional</div>
+                        <div class="comparison-col modern">3D Printing</div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="comparison-col">Construction Time</div>
+                        <div class="comparison-col traditional">Months to Years</div>
+                        <div class="comparison-col modern">Days to Weeks</div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="comparison-col">Labor Required</div>
+                        <div class="comparison-col traditional">Large Workforce</div>
+                        <div class="comparison-col modern">Minimal Operators</div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="comparison-col">Material Waste</div>
+                        <div class="comparison-col traditional">30-40%</div>
+                        <div class="comparison-col modern">Near Zero</div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="comparison-col">Design Flexibility</div>
+                        <div class="comparison-col traditional">Limited</div>
+                        <div class="comparison-col modern">Unlimited</div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="comparison-col">Quality Control</div>
+                        <div class="comparison-col traditional">Variable</div>
+                        <div class="comparison-col modern">Consistent</div>
+                    </div>
+                </div>
+                <div class="slide-images">
+                    <div class="image-gallery">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403710/pplx_project_search_images/5fa2e804382f3c04fc5e94fcd6b4b0fea180d6d7.png" alt="Modern 3D printed building model" class="gallery-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403709/pplx_project_search_images/d6e4dfc24d0265983f1e34cd68c9b01f0b2ef8ec.png" alt="3D printed modular components" class="gallery-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Challenges & Solutions -->
+        <div class="slide" data-slide="10">
+            <div class="slide-header">
+                <h2>🎯 Challenges & Solutions</h2>
+            </div>
+            <div class="slide-layout">
+                <div class="challenges-layout">
+                    <div class="challenges-column">
+                        <h3>⚠️ Key Challenges</h3>
+                        <div class="challenge-item">
+                            <span class="challenge-icon">📋</span>
+                            <span>Regulatory Standards</span>
+                        </div>
+                        <div class="challenge-item">
+                            <span class="challenge-icon">🔧</span>
+                            <span>Technical Limitations</span>
+                        </div>
+                        <div class="challenge-item">
+                            <span class="challenge-icon">💡</span>
+                            <span>Skills Gap</span>
+                        </div>
+                        <div class="challenge-item">
+                            <span class="challenge-icon">💰</span>
+                            <span>Initial Investment</span>
+                        </div>
+                    </div>
+                    <div class="solutions-column">
+                        <h3>✅ Strategic Solutions</h3>
+                        <div class="solution-item">
+                            <span class="solution-icon">📜</span>
+                            <span>Industry Standardization</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-icon">🔬</span>
+                            <span>R&D Investment</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-icon">🎓</span>
+                            <span>Training Programs</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-icon">🤝</span>
+                            <span>Public-Private Partnerships</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-images">
+                    <div class="featured-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403709/pplx_project_search_images/426a0dfda59d38df3a4dd41e84f4ab47d8b857af.png" alt="Construction workers with technology solutions" class="challenges-hero">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 11: Economic Impact & ROI -->
+        <div class="slide" data-slide="11">
+            <div class="slide-header">
+                <h2>💼 Economic Impact & ROI</h2>
+            </div>
+            <div class="economic-stats">
+                <div class="economic-card">
+                    <div class="economic-number">60%</div>
+                    <div class="economic-label">Cost Reduction</div>
+                </div>
+                <div class="economic-card">
+                    <div class="economic-number">70%</div>
+                    <div class="economic-label">Time Savings</div>
+                </div>
+                <div class="economic-card">
+                    <div class="economic-number">2-3</div>
+                    <div class="economic-label">Years ROI</div>
+                </div>
+                <div class="economic-card">
+                    <div class="economic-number">$50B</div>
+                    <div class="economic-label">Potential Savings (2030)</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 12: Future Innovations -->
+        <div class="slide" data-slide="12">
+            <div class="slide-header">
+                <h2>🚀 Future Innovations</h2>
+            </div>
+            <div class="future-layout">
+                <div class="future-column">
+                    <h3>🔮 Emerging Technologies</h3>
+                    <div class="future-item">
+                        <span class="future-icon">🤖</span>
+                        <span>AI-Powered Design Optimization</span>
+                    </div>
+                    <div class="future-item">
+                        <span class="future-icon">🌐</span>
+                        <span>IoT-Integrated Smart Buildings</span>
+                    </div>
+                    <div class="future-item">
+                        <span class="future-icon">🔬</span>
+                        <span>Bio-Based Construction Materials</span>
+                    </div>
+                    <div class="future-item">
+                        <span class="future-icon">⚡</span>
+                        <span>Multi-Material Printing</span>
+                    </div>
+                </div>
+                <div class="future-column">
+                    <h3>📅 Timeline Projections</h3>
+                    <div class="future-item">
+                        <span class="future-icon">2025</span>
+                        <span>Mainstream Adoption Begins</span>
+                    </div>
+                    <div class="future-item">
+                        <span class="future-icon">2027</span>
+                        <span>Multi-Story Buildings</span>
+                    </div>
+                    <div class="future-item">
+                        <span class="future-icon">2030</span>
+                        <span>Smart City Integration</span>
+                    </div>
+                    <div class="future-item">
+                        <span class="future-icon">2035</span>
+                        <span>Fully Automated Construction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 13: Implementation Timeline -->
+        <div class="slide" data-slide="13">
+            <div class="slide-header">
+                <h2>📅 Implementation Timeline</h2>
+            </div>
+            <div class="slide-layout">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Phase 1: Planning (3-6 months)</h3>
+                            <p>Feasibility studies, regulatory approvals, team formation</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Phase 2: Setup (6-12 months)</h3>
+                            <p>Equipment procurement, site preparation, staff training</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Phase 3: Pilot Projects (12-18 months)</h3>
+                            <p>Small-scale demonstrations, process optimization</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Phase 4: Scale-Up (18-24 months)</h3>
+                            <p>Commercial projects, market expansion</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-images">
+                    <div class="image-gallery">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403709/pplx_project_search_images/93bdf88018ce50b22559c48056f108172eb794c0.png" alt="Construction progress with workers" class="gallery-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403709/pplx_project_search_images/57e67df2680d24322246f527dc1a9194fb39ab21.png" alt="3D printed building construction phases" class="gallery-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 14: Environmental Impact -->
+        <div class="slide" data-slide="14">
+            <div class="slide-header">
+                <h2>🌱 Environmental Impact</h2>
+            </div>
+            <div class="environmental-stats">
+                <div class="env-card">
+                    <div class="env-icon">🌍</div>
+                    <div class="env-number">40%</div>
+                    <div class="env-label">CO₂ Reduction</div>
+                </div>
+                <div class="env-card">
+                    <div class="env-icon">💧</div>
+                    <div class="env-number">30%</div>
+                    <div class="env-label">Water Savings</div>
+                </div>
+                <div class="env-card">
+                    <div class="env-icon">♻️</div>
+                    <div class="env-number">95%</div>
+                    <div class="env-label">Waste Reduction</div>
+                </div>
+                <div class="env-card">
+                    <div class="env-icon">🔋</div>
+                    <div class="env-number">25%</div>
+                    <div class="env-label">Energy Efficiency</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 15: Key Conclusions -->
+        <div class="slide" data-slide="15">
+            <div class="slide-header">
+                <h2>🎯 Key Conclusions</h2>
+            </div>
+            <div class="slide-layout">
+                <div class="conclusions-grid">
+                    <div class="conclusion-card">
+                        <div class="conclusion-icon">🚀</div>
+                        <h3>Revolutionary Technology</h3>
+                        <p>3D printing is transforming construction with unprecedented speed and precision</p>
+                    </div>
+                    <div class="conclusion-card">
+                        <div class="conclusion-icon">💰</div>
+                        <h3>Economic Opportunity</h3>
+                        <p>Massive market potential with significant cost savings and ROI benefits</p>
+                    </div>
+                    <div class="conclusion-card">
+                        <div class="conclusion-icon">🌱</div>
+                        <h3>Sustainable Solution</h3>
+                        <p>Environmental benefits through reduced waste and carbon footprint</p>
+                    </div>
+                    <div class="conclusion-card">
+                        <div class="conclusion-icon">⚡</div>
+                        <h3>Action Required</h3>
+                        <p>Early adoption and strategic planning essential for competitive advantage</p>
+                    </div>
+                </div>
+                <div class="slide-images">
+                    <div class="featured-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1755156818/pplx_project_search_images/f944bc4bdffe279a6b7060ad5ce6d8aa3717a738.png" alt="Successful 3D printing project" class="conclusions-hero">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 16: Thank You -->
+        <div class="slide" data-slide="16">
+            <div class="thank-you-slide">
+                <div class="thank-you-content">
+                    <h1>Thank You</h1>
+                    <h2>Building the Future, Layer by Layer</h2>
+                    <div class="contact-info">
+                        <p>TEK CLUSTER '25</p>
+                        <p>September 13, 2025</p>
+                    </div>
+                    <div class="closing-message">
+                        <p>Questions & Discussion</p>
+                    </div>
+                </div>
+                <div class="slide-images">
+                    <div class="image-gallery grid-4">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1755156818/pplx_project_search_images/f944bc4bdffe279a6b7060ad5ce6d8aa3717a738.png" alt="Completed 3D printed house" class="gallery-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403709/pplx_project_search_images/57e67df2680d24322246f527dc1a9194fb39ab21.png" alt="3D printed building structure" class="gallery-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403709/pplx_project_search_images/93bdf88018ce50b22559c48056f108172eb794c0.png" alt="Construction team success" class="gallery-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756403709/pplx_project_search_images/d6e4dfc24d0265983f1e34cd68c9b01f0b2ef8ec.png" alt="3D printed components" class="gallery-image">
+                    </div>
+                </div>
+                <div class="thank-you-decoration">
+                    <div class="geometric-shape shape4"></div>
+                    <div class="geometric-shape shape5"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
